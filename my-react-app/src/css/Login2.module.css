@@ -1,0 +1,157 @@
+.wrapper_container{
+  width:100vw;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+.signup_content{
+  display:flex;
+  flex-direction:column;
+  align-self:center;
+  /* background-color:red; */
+  padding:40px;
+  max-width: 400px;
+  width:400px;
+  border: 1px solid lightgray;
+  margin-top:auto;
+  margin-bottom:auto;
+ 
+}
+.signup_details{
+  display:flex;
+  flex-direction:column;
+  
+
+}
+.app_title{
+  text-align:center;
+  font-size:2.5rem;
+  font-family: 'Courier New', Courier, monospace;
+}
+.app_motto{
+  text-align:center;
+  font-size:large;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom:20px;
+  color:gray;
+}
+.signup_footer{
+  display:flex;
+  flex-direction:column;
+  margin-top:auto;
+  gap:10px;
+  margin-bottom:50px;
+}
+.signup_footer > div{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+}
+.signup_form{
+  display:flex;
+  flex-direction:column;
+}
+
+.signup_form input{
+  height:35px;
+  border-radius:10px;
+  border-radius:6px;
+  margin:10px;
+  text-align:center;
+  background-color:#FFFFFF;
+  border: 1px solid lightgray;
+  height:40px;
+
+}
+.signup_form input:focus{
+  /* border: 1px solid blue; */
+  outline: 1px solid skyblue; /* Optional: removes default browser outline */
+}
+.signup_form button[type="submit"]{
+  height:40px;
+  border-radius:25px;
+  border-radius:6px;
+  color:white;
+  background-color:#0096FF;
+  background-color:#0077b6;
+  border:none;
+  margin:10px;
+  margin-bottom:50px;
+  font-weight:700;
+}
+.signup_form button[type="submit"]:hover{
+  /* background-color:#1F51FF; */
+  cursor:pointer;
+}
+.signup_form button[type="submit"]:disabled{
+  background-color:green;
+  cursor:not-allowed;
+  background-color:#0077b6;
+}
+.fb_login{
+  color:white;
+  font-size:1rem;
+  height:35px;
+  background-color:#007FFF;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  margin:10px;
+}
+.google_login{
+  color:white;
+  font-size:1rem;
+  height:35px;
+  background-color:#DC143C;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+  margin:10px;
+}
+.divider{
+  display:flex;
+  margin-bottom:20px;
+  align-items:center;
+  font-size:12px;
+}
+.divider::before,.divider::after{
+  content:"";
+  border-top:1px solid lightgray;
+  flex:1;
+}
+.divider::before{
+  margin-right:10px;
+}
+.divider::after{
+  margin-left:10px;
+}
+
+.contact_upload{
+  margin:10px;
+}
+.user_agreement{
+  margin:10px;
+}
+.login > div{
+  text-align:center;
+}
+.contact_upload > a,.user_agreement > a{
+  cursor:pointer;
+  text-decoration:none;
+  color:#1F51FF;
+}
+.login a{
+  cursor:pointer;
+  text-decoration:none;
+  color:#1F51FF;
+}
+
+.signup_form > div.forgot_password{
+  display:flex;
+  justify-content: center;
+}
+.forgot_password > a {
+  cursor:pointer;
+  text-decoration:none;
+  color:#1F51FF;
+}

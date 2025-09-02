@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: 'Oxygen', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* .card{
+  width:300px;
+  height:350px;
+  min-height:350px;
+} */
+
+/* .tip-tap-style{
+  width: 400px;
+  min-height:200px;
+} */
+/* .tiptap{
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px;
+  background:#fff;
+  font-size: 16px;
+  line-height: 1.6;
+min-height:100px;
+
+} */
+.p{
+  margin: 0px;
+}
+
+.icon{
+  font-size: 16px;
+  padding: 6px;
+}
+.button-group>button{
+  border: none;
+  background-color: white;
+  cursor:pointer;
+}
+.button-group>button:hover{
+  
+  background-color: lightgray;
+  border:1px solid lightgray;
+  border-radius:10px;
+}
+

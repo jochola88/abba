@@ -1,0 +1,64 @@
+.post_container{
+  padding:10px;
+  display:flex;
+ 
+}
+.post_photo{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:40px;
+  height:40px;
+  background-color:orange;
+  border-radius:50%;
+  font-weight:bold;
+  flex-shrink:0;
+}
+
+.post_main{
+  display:flex;
+  flex-direction:column;
+  padding-left:10px;
+}
+.post_header{
+  display:flex;
+}
+.post_menu{
+  justify-self:flex-end;
+  margin-left:auto;
+  padding-right:5px;
+}
+
+.post_content{
+  line-height:1.2;
+}
+.post_metrics{
+  display:flex;
+  justify-content:flex-start;
+}
+.post_metrics>a{
+  text-decoration:none;
+}
+.metrics_item{
+  color:black;
+  /* font-weight:bold; */
+  padding:10px;
+  color: gray;
+  /* font-size:12px; */
+}
+.post_separator{
+  background-color:lightgray;
+  height:1px;
+  border:none;
+}
+.profile_name,.post_time{
+  padding-right:5px;
+}
+
+.icon_comment{
+  font-size: 20px;
+  padding:10px;
+  font-weight:normal;
+  background-color:red;
+  color:red;
+}

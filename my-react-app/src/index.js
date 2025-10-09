@@ -3,56 +3,22 @@ import 'remixicon/fonts/remixicon.css';
 import ReactDOM from 'react-dom/client';
 import './App.css';
 import Main from './pages/Main'
-// import Blogs from './pages/Blogs'
-// import Contact from './pages/Main'
 import Layout from './pages/Layout'
 import NoPage from './pages/NoPage'
-import Login from './pages/Login'
-// import Signup from './pages/Signup'
 import Signup2 from './pages/Signup2'
 import CreatePost from './pages/CreatePost'
 import Login2 from './pages/Login2'
 import VerifyAccount from './pages/VerifyAccount'
 import ReviewPost from './pages/ReviewPost'
-// import Tiptap from './Tiptap.tsx'
-// import SimpleTiptap from './pages/SimpleTiptap'
-import Dashboard from './pages/Dashboard';
 import ProtectedRoute from './pages/ProtectedRoute'
 import usePostStore from './stores/PostStore';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import reportWebVitals from './reportWebVitals';
 
 
-// const PrivateRoute = ({ children }) => {
-//   return localStorage.getItem("token") ? children : <Navigate to="/signup" />;
-// };
-
-
-// const App = () => {
-//   return (
-//       <Tiptap />
-//   )
-// }
-
-
-// export default function App() {
-//   return (
-//     <BrowserRouter>
-//       <Routes>
-//         <Route path="/" element={<App />} />
-//       </Routes>
-//     </BrowserRouter>
-//   );
-// }
 
 export default function App() {
   const isAuthenticated = () => {
-    // const user = localStorage.getItem("user");
-    // if(user){
-    //   const token = JSON.parse(user).token;
-    //   if(token) return true;
-    // }
-    // return false;
     const isLoggedIn = usePostStore.getState().isAuthenticated;
     return isLoggedIn;
   }

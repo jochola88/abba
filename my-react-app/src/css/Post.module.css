@@ -1,0 +1,78 @@
+.a_comment,.a_upvote,.a_downvote,.a_like{
+display:inline-flex;
+gap:5px;
+background-color: #f0f3f6;
+padding:10px;
+border-radius:25px;
+cursor: pointer;
+  /* background-color: #77DD77;
+  background-color: #98FF98; */
+
+
+}
+
+.a_upvote{
+/* background-color: #9DC183; */
+/* color: white; */
+color:black;
+}
+.a_upvoted{
+background-color: #9DC183;
+color: white;
+}
+
+.a_downvote{
+/* background-color: #CD5C5C; */
+/* background-color:#C20F08; */
+/* background-color: #F08080; */
+/* background-color:#00ADEF; */
+/* background-color:#4CAF50; */
+/* background-color:#FF6F61; */
+/* background-color:#1E1E1E; */
+/* background-color:#121C2B; */
+/* background-color:#B0B0B0; */
+/* background-color:#00B8D9; */
+/* background-color:#FF6A88; */
+/* background-color:#0072FF; */
+/* background-color:#FFD200; */
+/* color: white; */
+color:black;
+}
+
+.a_comment:hover,.a_upvote:hover,.a_downvote:hover,.a_like:hover{
+  background-color:#C0D0DA;
+color:black;
+}
+/* .r-upvote{
+  color: green;
+  font-size:1.2em;
+  font-weight:bold;
+} */
+
+/* .r-downvote{
+  color: red;
+  font-size:1.2em;
+  font-weight:bold;
+} */
+
+.r_like{
+color:white;
+font-size:1.2em;
+font-weight:bold;
+/* color:#ADD8E6; */
+}
+
+.r_liked{
+color: red;
+/* color:#ADD8E6; */
+}
+/* .a-upvote{
+background-color:#F0F8FF;
+} */
+
+.a_downvoted{
+background-color: #CD5C5C;
+/* background-color: #F08080; */
+color: white;
+}
+
